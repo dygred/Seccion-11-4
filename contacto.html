@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Contacto</title>
+</head>
+<body>
+    <header></header>  
+    <nav>
+        <a href="contacto.html">Ir a Contacto</a>
+        <a href="Ir Principal">Ir a principal</a>
+    </nav>
+    <main class="container">
+        <div class="alert alert-secundary col-6 mx-auto" >
+            <form action="email.php" method="get">
+                <label for="">Nombre: </label>
+                <input type="text"name="nombre" id="" required minlength="3" placeholder="Igrese el Nombre"><br>
+
+                <label for="">Apéllido</label>
+                <input type="text" name="apellido" id="ape" required><br>
+
+                <label for="">Edad: </label>
+                <input type="number" name="edad" id=""min = "40" max="250"><br>
+
+                <label for="">Correo:</label>
+                <input type="email" name="email" id=""><br><br>
+
+                <label for="">Pais:</label>
+                <select name="pais" id="" required>
+                    <option value="">Costa Rica</option>
+                    <option value="">Venezuela</option>
+                    <option value="">Colombia</option>
+                    <option value="">Argentina</option>
+                </select>
+
+                <label for="">Fecha Nacimiento:</label>
+                <input type="date" name="fechanac" id="" min="2022-01-15">
+
+                <label for="">Estatura:</label>
+                <input type="number" name="numdec" id="" step="0.2"><br>
+
+                <label for="">Sexo:</label>
+                Femenino: <input type="radio" name="sexo" id=""value ="F">
+                Masculino: <input type="radio" name="sexo" id=""value ="M">
+                Otro: <input type="radio" name="sexo" id=""value ="O"><br>
+
+                <label for="comentarios">Comentarios:</label><br>
+                <textarea name="cometarios" id="comentarios" cols="70" rows="3"></textarea><br>
+
+                <label for="tym">Terminos y Condiciones:</label>
+                <input type="checkbox" name="tym" id="tym"><br><br>
+
+                <button type="submit" class="btn btn-dark">Enviar</button>
+                
+                
+            </form>
+        </div>
+    </main>
+    <footer style="border:1px solid black;text-align: center; ">
+        <span >
+            copy 2025 - dygred@gmail.com
+        </span>
+    </footer>
+</body>
+</html>
